@@ -2,10 +2,16 @@
 
 ### Installation
 
-1. git clone https://github.com/cm5168/Cobweb-iot.git
+1. Clone from the original repository
 
-2. cd Cobweb-iot
+<code> git clone https://github.com/cm5168/Cobweb-iot.git </code>
 
-3. sudo python setup.py install
+2. Change directory
+
+<code> cd Cobweb-iot </code>
+
+3. Install our python module
+
+<code> sudo python setup.py install </code>
 
 4. You can start programming
