@@ -7,7 +7,7 @@
 
 <code> >> acc = bbb.ACC() </code>
 
-##### 2. Read x,y
+##### 2. Read x,y,z
 
 <code> >> g = acc.read() # g[0] is x, g[1] is y, and g[2] is x </code>
 
