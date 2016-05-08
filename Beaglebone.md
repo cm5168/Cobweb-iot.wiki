@@ -3,24 +3,24 @@
 <code> >> import cobwebiot.beagle as bbb </code>
 
 ### Accelerometer
-#### Load
+##### 1. Load
 
 <code> >> acc = bbb.ACC() </code>
 
-#### Read x,y
+##### 2. Read x,y
 
 <code> >> g = acc.read() # g[0] is x, g[1] is y, and g[2] is x </code>
 
 ### Analog to Digital Convertor
-#### Load
+##### 1. Load
 
 <code> >> adc = bbb.ADC() </code>
 
-#### Start
+##### 2. Start
 
 <code> >> adc.start() </code>
 
-#### Read
+##### 3. Read
 
 <code> >> v = adc.read() # Voltage reading from ADC </code>
 
