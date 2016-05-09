@@ -6,5 +6,9 @@
 
 Setup SPI module
 
-<code> >> spi = rpi.SPI()
+<code> >> spi = rpi.SPI() </code>
+
+Read Data
+
+<code> >> data = spi.read() </code>
 
