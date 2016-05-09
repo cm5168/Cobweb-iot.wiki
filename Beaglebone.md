@@ -9,7 +9,8 @@
 
 ##### 2. Read x,y,z
 
-<code> >> g = acc.read() # g[0] is x, g[1] is y, and g[2] is x </code>
+<code> >> g = acc.read() </code>
+# g[0] is x, g[1] is y, and g[2] is x
 
 ### Analog to Digital Convertor
 ##### 1. Load
