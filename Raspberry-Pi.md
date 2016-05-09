@@ -4,5 +4,7 @@
 
 ### SPI
 
+Setup SPI module
+
 <code> >> spi = rpi.SPI()
 
